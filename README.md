@@ -36,8 +36,15 @@ Every file follows the same structure (see [`TEMPLATE.md`](./TEMPLATE.md)) so I 
 - [Keyboard Shortcuts](./shell/keyboard-shortcuts.md) — readline shortcuts, terminal control
 - [Getting Help](./shell/getting-help.md) — `man`, `--help`, `apropos`, `tldr`
 
+### Media
+- [Yt-dlp](./media/yt-dlp.md) — download videos and audio from Youtube and other sites
+
 ### System
 - [`sudo` & `su`](./system/sudo-su.md) — running commands as root or other users
+
+### Network
+- [`ssh`](./network/ssh.md) — secure shell, named keys, config aliases
+- [`scp`](./network/scp.md) — secure copy over SSH
 
 ---
 
@@ -91,7 +98,6 @@ A running list — pull request to self.
 - [ ] `git` (advanced)
 - [ ] `ffmpeg`
 - [ ] `rsync`
-- [ ] `ssh` & `scp`
 - [ ] `tar` & `gzip`
 - [ ] `awk`
 - [ ] `sed`
